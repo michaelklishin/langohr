@@ -1,6 +1,6 @@
 # Langohr, a feature-rich Clojure RabbitMQ client
 
-Langohr is a [Clojure RabbitMQ client](http://clojurerabbitmq.info) that embraces [AMQP 0.9.1 Model](http://www.rabbitmq.com/tutorials/amqp-concepts.html).
+Langohr is a Clojure RabbitMQ client that embraces [AMQP 0.9.1 Model](http://www.rabbitmq.com/tutorials/amqp-concepts.html).
 
 
 ## Project Goals
